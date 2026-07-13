@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.csv
+*.vtt
+*.json
+!examples/*.json
+.DS_Store
